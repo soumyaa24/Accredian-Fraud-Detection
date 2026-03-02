@@ -1,0 +1,9 @@
+# Ignore large dataset
+Fraud.csv
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Python compiled files
+__pycache__/
+*.pyc

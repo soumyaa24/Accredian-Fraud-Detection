@@ -1,0 +1,19 @@
+gh : 
+At line:1 char:1
++ gh auth login -w -h 
+github.com -p https > 
+auth_output.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (:String  
+  ) [], RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+! First copy your one-time 
+code: CCB1-B65F
+Open this URL to continue in 
+your web browser: https://git
+hub.com/login/device
